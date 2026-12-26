@@ -92,15 +92,36 @@ body {
   background: #88c1fa;
 }
 
-/* Bottom-right subtle 4-point sparkle */
-.sparkle-icon {
+/* Sunflower peeking in from the left edge — continuous smooth rotation */
+@keyframes sunflowerSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.sunflower-img {
   position: absolute;
-  right: 2.2%;
-  bottom: 6.4%;
-  width: 4.5cqi;
-  height: 4.5cqi;
+  left: -12.6%;
+  top: 13.5%;
+  width: 25.2%;
+  height: auto;
+  aspect-ratio: 1 / 1;
   z-index: 2;
   pointer-events: none;
+  user-select: none;
+  transform-origin: center center;
+  animation: sunflowerSpin 28s linear infinite;
+  will-change: transform;
+  filter: drop-shadow(2px 6px 14px rgba(180, 128, 12, 0.14));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sunflower-img {
+    animation: none;
+  }
 }
 
 /* Navbar */
@@ -188,20 +209,8 @@ body {
   transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
-/* Sunflower peeking in from the left edge */
-.sunflower-img {
-  position: absolute;
-  left: 0;
-  top: 11.6%;
-  width: 12.85%;
-  height: auto;
-  z-index: 2;
-  pointer-events: none;
-  user-select: none;
-  filter: drop-shadow(2px 6px 14px rgba(180, 128, 12, 0.14));
-}
-
-/* Original second photo (untouched assets/surya.png) positioned to match reference crop */
+/* Original second photo (untouched assets/surya.png) positioned slightly left
+   before the blue wave line, preserving original aspect ratio and softly fading bottom edges */
 .portrait-wrap {
   position: absolute;
   inset: 0;
@@ -212,7 +221,7 @@ body {
 
 .portrait-img {
   position: absolute;
-  left: -0.6%;
+  left: -2.2%;
   top: -36.5%;
   width: 57.5%;
   height: auto;
@@ -222,35 +231,26 @@ body {
   -webkit-mask-image: linear-gradient(
     to bottom,
     #000 0%,
-    #000 72%,
-    rgba(0, 0, 0, 0.88) 80%,
-    rgba(0, 0, 0, 0.45) 90%,
-    transparent 99%
+    #000 54%,
+    rgba(0, 0, 0, 0.9) 59%,
+    rgba(0, 0, 0, 0.56) 63.5%,
+    rgba(0, 0, 0, 0.18) 66.8%,
+    transparent 68.5%
   );
   mask-image: linear-gradient(
     to bottom,
     #000 0%,
-    #000 72%,
-    rgba(0, 0, 0, 0.88) 80%,
-    rgba(0, 0, 0, 0.45) 90%,
-    transparent 99%
+    #000 54%,
+    rgba(0, 0, 0, 0.9) 59%,
+    rgba(0, 0, 0, 0.56) 63.5%,
+    rgba(0, 0, 0, 0.18) 66.8%,
+    transparent 68.5%
   );
 }
 
-/* Extra soft misty bottom-left glow matching the dreamy fade on the shirt */
+/* Soft bottom atmospheric fade handled cleanly by portrait-img mask so the blue wave stays sharp */
 .portrait-fade {
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 46%;
-  height: 30%;
-  background: radial-gradient(
-    ellipse 68% 82% at 12% 100%,
-    rgba(245, 250, 255, 0.78) 0%,
-    rgba(241, 248, 255, 0.36) 44%,
-    rgba(241, 248, 255, 0) 78%
-  );
-  pointer-events: none;
+  display: none;
 }
 
 /* Hero Right Text Block — strictly right-aligned at 8.4% from right edge */
@@ -585,8 +585,9 @@ body {
   }
 
   .sunflower-img {
-    top: 76px;
-    width: 82px;
+    left: -82px;
+    top: 72px;
+    width: 164px;
   }
 
   .portrait-wrap {
@@ -688,12 +689,5 @@ body {
 
   .dot-grid {
     display: none;
-  }
-
-  .sparkle-icon {
-    width: 40px;
-    height: 40px;
-    right: 12px;
-    bottom: 18px;
   }
 }
