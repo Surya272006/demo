@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Surya Samanta — Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page-stage">
+    <section class="hero-card" aria-label="Surya Samanta Portfolio Hero">
+      <!-- Layered organic wave background matching the reference layout -->
+      <svg
+        class="bg-waves"
+        viewBox="0 0 1208 657"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <defs>
+          <linearGradient id="bgBase" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#f7fbff" />
+            <stop offset="48%" stop-color="#eef7ff" />
+            <stop offset="100%" stop-color="#d9efff" />
+          </linearGradient>
+
+          <linearGradient id="waveTall" x1="15%" y1="0%" x2="90%" y2="100%">
+            <stop offset="0%" stop-color="#bfe2ff" stop-opacity="0.58" />
+            <stop offset="55%" stop-color="#a8d8ff" stop-opacity="0.48" />
+            <stop offset="100%" stop-color="#8ecaff" stop-opacity="0.52" />
+          </linearGradient>
+
+          <linearGradient id="waveRight" x1="0%" y1="30%" x2="100%" y2="75%">
+            <stop offset="0%" stop-color="#89cbff" stop-opacity="0.62" />
+            <stop offset="55%" stop-color="#60b8ff" stop-opacity="0.68" />
+            <stop offset="100%" stop-color="#8fd0ff" stop-opacity="0.45" />
+          </linearGradient>
+
+          <linearGradient id="waveLower" x1="20%" y1="10%" x2="95%" y2="95%">
+            <stop offset="0%" stop-color="#9ad3ff" stop-opacity="0.55" />
+            <stop offset="52%" stop-color="#76c2ff" stop-opacity="0.55" />
+            <stop offset="100%" stop-color="#d7eeff" stop-opacity="0.6" />
+          </linearGradient>
+
+          <linearGradient id="waveBottomRight" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#bfe4ff" stop-opacity="0.35" />
+            <stop offset="100%" stop-color="#f0f9ff" stop-opacity="0.72" />
+          </linearGradient>
+
+          <linearGradient id="waveTopLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#d8eeff" stop-opacity="0.42" />
+            <stop offset="100%" stop-color="#f5fbff" stop-opacity="0" />
+          </linearGradient>
+
+          <radialGradient id="topCenterGlow" cx="50%" cy="0%" r="55%">
+            <stop offset="0%" stop-color="#cce7ff" stop-opacity="0.45" />
+            <stop offset="100%" stop-color="#f4faff" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+
+        <!-- Base fill -->
+        <rect width="1208" height="657" fill="url(#bgBase)" />
+
+        <!-- Subtle top-center atmospheric glow -->
+        <ellipse cx="640" cy="40" rx="520" ry="260" fill="url(#topCenterGlow)" />
+
+        <!-- Very subtle upper-left curved wash behind hair -->
+        <ellipse cx="140" cy="40" rx="340" ry="220" fill="url(#waveTopLeft)" />
+
+        <!-- Soft subtle blue curve peeking behind left edge under sunflower -->
+        <path
+          d="M 0 322 C 28 320, 56 336, 72 372 C 80 390, 62 414, 24 416 L 0 416 Z"
+          fill="#c4e4ff"
+          opacity="0.52"
+        />
+
+        <!-- Tall organic blue shape sweeping from upper-center behind headline -->
+        <path
+          d="M 852 0
+             C 760 56, 718 135, 725 228
+             C 733 326, 800 412, 775 495
+             C 752 572, 650 618, 565 657
+             L 1208 657
+             L 1208 0 Z"
+          fill="url(#waveTall)"
+        />
+
+        <!-- Sweeping diagonal sky-blue wave rising on the right -->
+        <path
+          d="M 1208 212
+             C 1138 228, 1085 268, 1030 330
+             C 955 415, 868 480, 748 506
+             C 645 529, 578 575, 535 657
+             L 1208 657 Z"
+          fill="url(#waveRight)"
+        />
+
+        <!-- Foreground smooth translucent wave across bottom-right -->
+        <path
+          d="M 1208 355
+             C 1148 398, 1110 468, 1045 516
+             C 965 576, 845 580, 748 614
+             C 695 632, 668 648, 650 657
+             L 1208 657 Z"
+          fill="url(#waveLower)"
+        />
+
+        <!-- Soft light highlight corner wave at bottom right -->
+        <path
+          d="M 1208 468
+             C 1132 510, 1055 568, 985 657
+             L 1208 657 Z"
+          fill="url(#waveBottomRight)"
+        />
+
+        <!-- Upper-right subtle light wash -->
+        <ellipse cx="1095" cy="115" rx="220" ry="155" fill="#e9f5ff" opacity="0.48" />
+      </svg>
+
+      <!-- Faint dotted square grid decoration (top right) -->
+      <div class="dot-grid" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <!-- Subtle 4-point sparkle decoration (bottom right) -->
+      <svg
+        class="sparkle-icon"
+        viewBox="0 0 64 64"
+        aria-hidden="true"
+      >
+        <path
+          d="M32 2 C34 22, 42 30, 62 32 C42 34, 34 42, 32 62 C30 42, 22 34, 2 32 C22 30, 30 22, 32 2 Z"
+          fill="#f2f9ff"
+          opacity="0.72"
+        />
+      </svg>
+
+      <!-- Navigation Bar -->
+      <header class="navbar">
+        <a href="#home" class="brand">Surya Samanta</a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link active" data-section="Home">Home</a>
+          <a href="#about" class="nav-link" data-section="About">About</a>
+          <a href="#services" class="nav-link" data-section="Services">Services</a>
+          <a href="#portfolio" class="nav-link" data-section="Portfolio">Portfolio</a>
+          <a href="#contact" class="nav-link" data-section="Contact">Contact</a>
+        </nav>
+      </header>
+
+      <!-- Sunflower accent peeking from left edge -->
+      <img
+        src="assets/sunflower.png"
+        alt=""
+        class="sunflower-img"
+        aria-hidden="true"
+      />
+
+      <!-- Original uploaded portrait photo (untouched) -->
+      <div class="portrait-wrap">
+        <img
+          src="assets/surya.png"
+          alt="Surya Samanta portrait"
+          class="portrait-img"
+        />
+        <div class="portrait-fade" aria-hidden="true"></div>
+      </div>
+
+      <!-- Hero Right Content -->
+      <div class="hero-content" id="home">
+        <h1 class="hero-title">Hi, I'm Surya Samanta</h1>
+        <h2 class="hero-subtitle">Frontend Developer</h2>
+        <p class="hero-description">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi, ea<br class="desktop-br" />
+          blanditiis dolorum facere vitae quos aperiam, magnam delectus illum<br class="desktop-br" />
+          voluptate corrupti. Cupiditate non quisquam ex.
+        </p>
+
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary" data-open-modal="hire">
+            Hire Me
+          </button>
+          <button type="button" class="btn btn-outline" data-open-modal="talk">
+            Let's Talk
+          </button>
+        </div>
+      </div>
+
+      <!-- Social Links (Bottom Right) -->
+      <div class="social-links" aria-label="Social Media">
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn"
+          aria-label="Facebook"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M14.5 21v-8.1h2.7l.4-3.1h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.6V3.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.3H8.6v3.1h2.7V21h3.2z"
+            />
+          </svg>
+        </a>
+        <a
+          href="https://twitter.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn"
+          aria-label="Twitter"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M21.5 6.6c-.7.3-1.5.5-2.3.6.8-.5 1.5-1.3 1.8-2.2-.8.5-1.7.8-2.6 1-1.5-1.6-4.1-1.7-5.7-.1-1.1 1-1.5 2.5-1.2 3.9-3.3-.2-6.3-1.7-8.3-4.2-1 1.8-.5 4.1 1.2 5.3-.7 0-1.3-.2-1.8-.5v.1c0 1.9 1.4 3.6 3.2 4-.6.2-1.2.2-1.8.1.5 1.7 2.1 2.8 3.8 2.8-1.4 1.1-3.2 1.7-5 1.7-.3 0-.6 0-.9-.1 1.8 1.2 3.9 1.8 6.1 1.8 7.3 0 11.4-6.1 11.4-11.4v-.5c.8-.6 1.5-1.3 2-2.1z"
+            />
+          </svg>
+        </a>
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn"
+          aria-label="LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M6.8 8.3a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6zM5.2 9.8h3.1V19H5.2V9.8zm5 0h3v1.3h.1c.4-.8 1.4-1.6 3-1.6 3.2 0 3.8 2.1 3.8 4.8V19h-3.1v-4.2c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2V19h-3.1V9.8z"
+            />
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Contact / Hire Me Modal -->
+  <div class="modal-backdrop" id="contactModal" hidden>
+    <div
+      class="modal-card"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <button type="button" class="modal-close" id="closeModal" aria-label="Close modal">
+        &times;
+      </button>
+      <h3 id="modalTitle">Let's Work Together</h3>
+      <p class="modal-subtitle" id="modalSubtitle">
+        Send a quick message and Surya will get back to you soon.
+      </p>
+      <form id="contactForm" class="contact-form">
+        <label>
+          <span>Your Name</span>
+          <input type="text" name="name" placeholder="Enter your name" required />
+        </label>
+        <label>
+          <span>Email Address</span>
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea
+            name="message"
+            rows="4"
+            placeholder="Tell me about your project..."
+            required
+          ></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary modal-submit">
+          Send Message
+        </button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
